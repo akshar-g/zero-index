@@ -10,6 +10,8 @@
 
 <br>
 
+[![Live site](https://img.shields.io/badge/live%20site-zero--index--dev.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://zero-index-dev.vercel.app/)
+
 ![Tools](https://img.shields.io/badge/tools-1,400%2B-2d8cff?style=for-the-badge)
 ![Categories](https://img.shields.io/badge/categories-40%2B-6c5ce7?style=for-the-badge)
 ![Build step](https://img.shields.io/badge/build%20step-none-22c55e?style=for-the-badge)
@@ -22,7 +24,7 @@
 
 <br><br>
 
-[✨ Features](#-features) · [📚 What's inside](#-whats-inside) · [🚀 Quick start](#-quick-start) · [🌐 Deploy](#-deploy-to-github-pages) · [🤝 Contribute](#-add-a-site) · [🙏 Credits](#-credits)
+[🌐 Live site](https://zero-index-dev.vercel.app/) · [✨ Features](#-features) · [📚 What's inside](#-whats-inside) · [🚀 Quick start](#-quick-start) · [🌐 Deploy](#-deploy-to-github-pages) · [🤝 Contribute](#-add-a-site) · [🙏 Credits](#-credits)
 
 </div>
 
@@ -35,6 +37,8 @@ Most "free tools" lists are full of products that give you a taste and then ask 
 **Zero Index does the opposite.** It collects lesser-known, open-source and public-interest tools that are genuinely free to use, from video editors and design apps to open data, privacy tools, learning sites and weather maps. One page, one search box, everything in reach.
 
 > 🧭 *Don't search the whole internet for a free alternative. Search here first.*
+
+👉 **Try it now: [zero-index-dev.vercel.app](https://zero-index-dev.vercel.app/)**
 
 ---
 
@@ -90,7 +94,7 @@ A few of the 40+ categories:
 
 ```bash
 # clone
-git clone https://github.com/<your-username>/zero-index.git
+git clone https://github.com/akshar-g/zero-index.git
 cd zero-index
 
 # open it, that's it
@@ -107,10 +111,12 @@ No install. No build. Just open `index.html` in any modern browser.
 
 ## 🌐 Deploy to GitHub Pages
 
-1. 📤 Push the repo to GitHub.
+The live site runs on [Vercel](https://zero-index-dev.vercel.app/), but because it's a single static file, it works on GitHub Pages too:
+
+1. 📤 Fork or push the repo to your own GitHub account.
 2. ⚙️ Go to **Settings → Pages**.
 3. 🌿 Under **Build and deployment**, choose **Deploy from a branch**, then pick `main` and `/ (root)`.
-4. ✅ Save. Your site goes live at `https://<your-username>.github.io/<repo-name>/`.
+4. ✅ Save. Your site goes live at `https://<your-username>.github.io/zero-index/`.
 
 🖼️ Then set `assets/social-preview.png` as the **Social preview** image under **Settings → General**.
 
@@ -136,7 +142,7 @@ Name|domain.com/optional/path|F|Short description
 - ✅ Legal to use and share
 - ❌ No piracy, cracked software or freemium traps
 
-Open a pull request, or use the **💡 Suggest a site** issue template. Full guide in [CONTRIBUTING.md](CONTRIBUTING.md).
+Open a pull request on [akshar-g/zero-index](https://github.com/akshar-g/zero-index), or use the **💡 Suggest a site** issue template. Full guide in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
@@ -158,7 +164,7 @@ Open a pull request, or use the **💡 Suggest a site** issue template. Full gui
 - [ ] 🧩 Optional dark / light switch
 - [ ] 📬 A "recently added" shelf
 
-Have an idea? Open an issue. 💬
+Have an idea? [Open an issue](https://github.com/akshar-g/zero-index/issues). 💬
 
 ---
 
@@ -178,7 +184,7 @@ Code is released under the **[MIT License](LICENSE)**. Listed tools belong to th
 
 <br>
 
-### ⭐ If Zero Index saved you money, give it a star!
+### ⭐ If Zero Index saved you money, [give it a star](https://github.com/akshar-g/zero-index)!
 
 <sub>Built with care for everyone who likes good tools that cost nothing.</sub>
 
